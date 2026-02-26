@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-23T15:16:32 CST" name="Suite" finished-at="2026-02-23T15:17:17 CST" duration-ms="45692">
+    <groups>
+    </groups>
+    <test started-at="2026-02-23T15:16:32 CST" name="Test" finished-at="2026-02-23T15:17:17 CST" duration-ms="45692">
+      <class name="Practise.AppiumFramework.ecommerce_scrollTo2">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Practise.AppiumFramework.ecommerce_scrollTo2@2de23121]" started-at="2026-02-23T15:16:32 CST" name="setup" finished-at="2026-02-23T15:16:41 CST" duration-ms="9237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enterUserDetailsTest()[pri:1, instance:Practise.AppiumFramework.ecommerce_scrollTo2@2de23121]" started-at="2026-02-23T15:16:41 CST" name="enterUserDetailsTest" finished-at="2026-02-23T15:16:56 CST" duration-ms="15099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterUserDetailsTest -->
+        <test-method signature="addProductToCartTest()[pri:2, instance:Practise.AppiumFramework.ecommerce_scrollTo2@2de23121]" started-at="2026-02-23T15:16:56 CST" name="addProductToCartTest" finished-at="2026-02-23T15:17:06 CST" duration-ms="10246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartTest -->
+        <test-method signature="openCartTest()[pri:3, instance:Practise.AppiumFramework.ecommerce_scrollTo2@2de23121]" started-at="2026-02-23T15:17:06 CST" name="openCartTest" finished-at="2026-02-23T15:17:16 CST" duration-ms="10239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCartTest -->
+        <test-method signature="verifyProductInCartTest()[pri:4, instance:Practise.AppiumFramework.ecommerce_scrollTo2@2de23121]" started-at="2026-02-23T15:17:16 CST" name="verifyProductInCartTest" finished-at="2026-02-23T15:17:17 CST" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductInCartTest -->
+        <test-method signature="validateCartTotalTest()[pri:5, instance:Practise.AppiumFramework.ecommerce_scrollTo2@2de23121]" started-at="2026-02-23T15:17:17 CST" name="validateCartTotalTest" finished-at="2026-02-23T15:17:17 CST" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCartTotalTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Practise.AppiumFramework.ecommerce_scrollTo2@2de23121]" started-at="2026-02-23T15:17:17 CST" name="tearDown" finished-at="2026-02-23T15:17:17 CST" duration-ms="659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Practise.AppiumFramework.ecommerce_scrollTo2 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
